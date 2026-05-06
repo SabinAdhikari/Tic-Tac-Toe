@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="Style.css" />
+  </head>
+
+  <body>
+    <main class="app">
+      <section class="game-panel" aria-labelledby="game-title">
+        <div class="header">
+          <h1 id="game-title">Tic Tac Toe</h1>
+          <p id="status" aria-live="polite">O's turn</p>
+        </div>
+
+        <div class="msg-container hide" aria-live="polite">
+          <p id="msg"></p>
+          <button id="new-btn" type="button">New Game</button>
+        </div>
+
+        <div class="game-box">
+          <button class="box" type="button" aria-label="Top left square"></button>
+          <button class="box" type="button" aria-label="Top center square"></button>
+          <button class="box" type="button" aria-label="Top right square"></button>
+          <button class="box" type="button" aria-label="Middle left square"></button>
+          <button class="box" type="button" aria-label="Middle center square"></button>
+          <button class="box" type="button" aria-label="Middle right square"></button>
+          <button class="box" type="button" aria-label="Bottom left square"></button>
+          <button class="box" type="button" aria-label="Bottom center square"></button>
+          <button class="box" type="button" aria-label="Bottom right square"></button>
+        </div>
+
+        <button id="res" type="button">Reset</button>
+      </section>
+    </main>
+
+    <script src="Logic.js"></script>
+  </body>
+</html>
